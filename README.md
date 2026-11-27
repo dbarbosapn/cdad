@@ -58,10 +58,26 @@ Every arrow ends at a **review stop**: you read the change, then decide.
 
 ## Install
 
+From GitHub:
+
 ```
 /plugin marketplace add dbarbosapn/cdad
 /plugin install cdad@cdad
 ```
+
+From a clone, for example to pin a version or try local changes:
+
+```
+git clone https://github.com/dbarbosapn/cdad.git ~/cdad
+```
+
+```
+/plugin marketplace add ~/cdad
+/plugin install cdad@cdad
+```
+
+Run `/plugin marketplace update cdad` after a `git pull` to pick up changes. To try a clone in one session without installing it,
+start Claude Code with `claude --plugin-dir ~/cdad`.
 
 ## What a cdad repo looks like
 
