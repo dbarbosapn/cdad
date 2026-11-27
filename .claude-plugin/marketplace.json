@@ -1,0 +1,17 @@
+{
+  "name": "cdad",
+  "owner": {
+    "name": "dbarbosapn",
+    "url": "https://github.com/dbarbosapn"
+  },
+  "description": "Client-driven agentic development, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "cdad",
+      "source": "./",
+      "description": "Spec-first, owner-reviewed agent workflow: bootstrap the docs, ingest mockups or API contracts, plan milestones, work one task at a time, hand off to other agents.",
+      "category": "productivity",
+      "keywords": ["workflow", "planning", "mockups", "spec", "agents", "review"]
+    }
+  ]
+}

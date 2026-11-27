@@ -1,0 +1,22 @@
+{
+  "name": "cdad",
+  "version": "0.1.0",
+  "description": "Client-driven agentic development: the client's spec (mockups or an API contract) is the source of truth, the owner decides, and agents work a board one reviewable task at a time.",
+  "author": {
+    "name": "dbarbosapn",
+    "url": "https://github.com/dbarbosapn"
+  },
+  "repository": "https://github.com/dbarbosapn/cdad",
+  "license": "MIT",
+  "keywords": ["workflow", "planning", "mockups", "spec", "agents", "review", "project-management"],
+  "skills": [
+    "./skills/bootstrap",
+    "./skills/ingest-spec",
+    "./skills/decide",
+    "./skills/plan",
+    "./skills/next-task",
+    "./skills/accept",
+    "./skills/handoff",
+    "./skills/milestone-exit"
+  ]
+}
